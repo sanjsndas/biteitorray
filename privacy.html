@@ -1,0 +1,976 @@
+
+
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="files-src/javascript/jquery.min.js"></script>
+        <title>Biteitorray | Personal Information Protection Policy</title>
+        <meta property="og:title" content="Biteitorray | Personal Information Protection Policy" />
+        <meta property="og:image" content="logo-icon.svg"/>
+        
+        <meta property="og:description" content="Biteitorray | Personal Information Protection Policy">
+        <meta name="description" content="Biteitorray | Personal Information Protection Policy">
+        <link rel="stylesheet" href="files-src/style/bootstrap.css">
+        <link rel="stylesheet" href="files-src/style/jquery.fancybox.css">
+        <link rel="stylesheet" href="files-src/style/bootstrap-icons.css">
+        <link rel="stylesheet" href="files-src/style/slick.css">
+        <link rel="stylesheet" href="files-src/style/slick-theme.css">
+        <link rel="stylesheet" href="files-src/style/animate.css">
+        
+
+        <link href="https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Calistoga&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="logo-icon.svg" type="image/x-icon">
+
+        <style>
+            * > button{
+                outline: none;
+                border: none;
+                background: inherit;
+                }
+                .but1{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                will-change: box-shadow,transform;
+                background: radial-gradient( 100% 100% at 100% 0%, #89E5FF 0%, #5468FF 100% );
+                box-shadow: 0px 2px 4px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px rgb(58 65 111 / 50%);
+                padding: 0 10px;
+                border-radius: 6px;
+                color: #fff;
+                min-height: 48px;
+                line-height: 44px;
+                font-size: 16px;
+                text-shadow: 0 1px 0 rgb(0 0 0 / 40%);
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                }
+
+                .but1:hover {
+                    box-shadow: 0px 4px 8px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #3c4fe0;
+                    transform: translateY(-2px);
+                    color: #fff;
+                }
+                .but1:active{
+                    box-shadow: inset 0px 3px 7px #3c4fe0;
+                    transform: translateY(2px);
+                }
+                .but2{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                will-change: box-shadow,transform;
+                background: #FCFCFD;
+                box-shadow: 0px 2px 4px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #d6d6e7;
+                min-height: 48px;
+                line-height: 48px;
+                padding: 0 10px;
+                font-size: 16px;
+                border-radius: 6px;
+                color: #36395a;
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                }
+                .but2:hover {
+                    box-shadow: 0px 4px 8px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #d6d6e7;
+                    transform: translateY(-2px);
+                }
+                .but2:active{
+                    box-shadow: inset 0px 3px 7px #d6d6e7;
+                    transform: translateY(2px);
+                }
+                .but3{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                font-weight: 400;
+                color: #fff;
+                font-size: 14px;
+                min-height: 38px;
+                padding: 10px 24px;
+                border-radius: 50px;
+                background-image: linear-gradient(180deg,#7c8aff,#3c4fe0);
+                box-shadow: 0 4px 11px 0 rgb(37 44 97 / 15%), 0 1px 3px 0 rgb(93 100 148 / 20%);
+                transition: all .2s ease-out;
+                }
+                .but3:hover{
+                    box-shadow: 0 8px 22px 0 rgb(37 44 97 / 15%), 0 4px 6px 0 rgb(93 100 148 / 20%);
+                    color: #fff;
+                }
+                .but4{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                font-size: 16px;
+                text-decoration: none;
+                line-height: 1;
+                position: relative;
+                padding: 10px;
+                background: #1abebf;
+                background-image: linear-gradient(122deg,#37e0e0,#1abebe);
+                background-size: 300px,300px,100%;
+                color: #fff;
+                border-bottom: 5px solid #ffc600;
+                box-shadow: 0 0 3px 3px rgb(0 0 0 / 5%);
+                text-shadow: 0 0 3px rgb(0 0 0 / 30%);
+                transition: all .3s;
+                }
+                .but4:hover{
+                    box-shadow: 0 0 3px 3px rgb(0 0 0 / 8%);
+                    color: #fff;
+                }
+                .but5{
+                display: inline-block;
+                outline: 0;
+                cursor: pointer;
+                border: none;
+                padding: 0 10px;
+                min-height: 45px;
+                line-height: 45px;
+                border-radius: 7px;
+                background-color: #0070f3;
+                color: white;
+                font-weight: 400;
+                font-size: 16px;
+                box-shadow: 0 4px 14px 0 rgb(0 118 255 / 39%);
+                transition: background 0.2s ease,color 0.2s ease,box-shadow 0.2s ease;
+                }
+                .but5:hover{
+                    background: rgba(0,118,255,0.9);
+                    box-shadow: 0 6px 20px rgb(0 118 255 / 23%);
+                    color: #fff;
+                }
+                .but6{
+                display: inline-block;
+                outline: 0;
+                cursor: pointer;
+                border-radius: 6px;
+                border: 2px solid #ff4742;
+                color: #fff;
+                background-color: #ff4742;
+                padding: 10px;
+                box-shadow: rgba(0, 0, 0, 0.07) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 1.5px 0px;
+                font-weight: 400;
+                font-size: 16px;
+                min-height: 42px;
+                }
+                .but6:hover{
+                    background: 0 0;
+                    color: #ff4742;
+                }
+
+                .but7{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                font-size: 16px;
+                font-weight: 400;
+                color: #fff;
+                cursor: pointer;
+                background-image: linear-gradient(to right,#e052a0,#f15c41)!important;
+                border-radius: 3px;
+                padding: 16px 18px 10px;
+                white-space: nowrap;
+                }
+                .but7:hover {
+                    background-color: #e6375a;
+                    background-image: none!important;
+                    color: #fff;
+                }
+                .but8{
+                    display: inline-block;
+                    outline: 0;
+                    border: none;
+                    cursor: pointer;
+                    padding: 0 10px;
+                    border-radius: 50px;
+                    min-width: 200px;
+                    padding: 15px;
+                    text-align: center;
+                    font-size: 16px;
+                    background-color: #fd0;
+                    font-weight: 400;
+                    color: #222;
+                }
+                .but8:hover{
+                color: #fff;
+                }
+                .but9{
+                display: inline-block;
+                outline: 0;
+                text-align: center;
+                cursor: pointer;
+                padding: 10px 30px;
+                border: 0;
+                color: #fff;
+                font-size: 16px;
+                background: #00d301;
+                background: -webkit-linear-gradient(-196deg,#00d301,#36c275 50%,#00a562);
+                background: -webkit-linear-gradient(164deg,#00d301,#36c275 50%,#00a562);
+                background: linear-gradient(286deg,#00d301,#36c275 50%,#00a562);
+                line-height: 30px;
+                font-weight: 400;
+                transition: background,color .1s ease-in-out;
+                }
+                .but10{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                background-color: white;
+                border-radius: 4px;
+                padding: 8px 10px;
+                font-size: 16px;
+                font-weight:400;
+                color: rgb(43, 108, 176);
+                border: 1px solid rgb(66, 153, 225);
+                line-height: 26px;
+                }
+
+              .form-floating>label{
+                color: #333;
+              }
+            body{
+                font-family: 'Yantramanav', sans-serif !important;
+                direction: ltr;
+                font-size: 16px;
+                margin: 0;
+                line-height: 1.5;
+                background-image: linear-gradient(to bottom, #160651, #002d71, #004d8a, #006d9b, #228ca8);
+                min-height: 1500px;
+                color: #ffffff;
+            }
+            .pad-div {
+                padding: 119px 0px;
+            }
+            .pad-2 {
+                padding-top: 67px;
+            }
+            .main--block {
+                overflow: hidden;
+            }
+            .statformblock {
+                overflow: hidden;
+            }
+            .cont-div  {
+                overflow: hidden;
+            }
+            .com-pad {
+                overflow: hidden;
+            }
+            :root{
+                --colorOne: #00367F;
+                --colorSecond: #160651;
+            }
+            .info-form {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+            .input-formbox-element{
+                display: block;
+                width: 100%;
+                padding: 10px;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 1.5;
+                color: #212529;
+                background-color: #fff;
+                background-clip: padding-box;
+                border: 1px solid #ced4da;
+                -webkit-appearance: none;
+                -moz-appearance: none;
+                appearance: none;
+                border-radius: 0.25rem;
+                transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+            }
+            .textarea-formbox-element{
+                width: 100%;
+                border: 1px solid #ced4da;
+                border-radius: 0.25rem;
+                padding: 10px;
+                font-size: 16px;
+                font-weight: 700;
+            }
+            .header-box{
+                padding: 22px 0px;
+                width: 100%;
+            }
+            .header-box .row{
+                align-items: center;
+            }
+            .header-box--logo{
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                justify-content: start;
+            }
+            .header-box--logo img{
+                max-width: 50px;
+            }
+            .header-box--logo h2{
+                font-family: 'Calistoga', sans-serif;
+                font-size: 34px;
+                margin: 0;
+                color: #ffffff;
+            }
+            .navigation{
+                display: flex;
+                gap: 22px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            .navigation a{
+                color: #ffffff;
+                text-decoration: none;
+                font-size: 18px;
+                font-weight:900;
+                transition: opacity 200ms ease-in-out;
+                text-transform: uppercase;
+            }
+            .navigation a:hover{
+                opacity: 0.7;
+                transition: opacity 200ms ease-in-out;
+            }
+            .header-box--phone{
+                display: flex;
+                justify-content: end;
+            }
+            .header-box--phone a{
+                text-decoration: none;
+            }
+            .header_fixed {
+                position: fixed;
+                left: 0;
+                top: 0;
+                background-image: linear-gradient(to bottom, #160651, #002d71, #004d8a, #006d9b, #228ca8);
+                box-shadow: 0px 0px 7px #606060;
+                z-index: 99999;
+            }
+            .bigPadding{
+                padding-top: 152px;
+                padding-bottom: 152px;
+            }
+            .middlePadding{
+                padding-top: 119px;
+                padding-bottom: 119px;
+            }
+            .header-content-info{
+                display: flex;
+                flex-direction: column-reverse;
+                align-items: center;
+                text-align: center;
+                gap: 47px;
+                color: #ffffff;
+            }
+            .header-content-info h2{
+                font-size: 41px;
+            }
+            .static--box ul{
+                margin: 0;
+                padding: 0;
+                display: flex;
+                gap: 30px;
+                font-size: 23px
+            }
+            .static--box li{
+                list-style: none;
+            }
+            .static--box li span{
+                font-weight: 900;
+            }
+            .worktime--box h5{
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+            .worktime--box__count{
+                display: flex;
+                gap: 22px;
+                font-size: 18px;
+            }
+            .worktime--box__count span{
+                font-weight: 900;
+            }
+            .hbut{
+                text-decoration: none;
+                max-width: 600px;
+                width: 100%;
+            }
+            .main--block__media{
+                display: flex;
+                flex-direction: column;
+                gap: 47px;
+            }
+            .main--block__picture{
+                display: flex;
+                justify-content: center;
+            }
+            .main--block__picture img{
+                height: 433px;
+                object-fit: contain;
+                max-width: 100%;
+            }
+            .main--block__content h1{
+                font-weight: 700;
+                font-size: 23px;
+                margin-bottom: 22px;
+            }
+            .title-section{
+                margin-bottom: 47px;
+                text-align: center;
+                font-size: 26px;
+                font-weight: 700;
+                text-capitalize: text-uppercase;
+            }
+            .slide-partners{
+                direction: ltr !important;
+            }
+            .slide-partners__box{
+                display: flex;
+                height: 100%;
+                align-items: center;
+                justify-content: center;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+            .slide-partners__box img{
+                max-width: 100%;
+            }
+            .slick-dots li.slick-active button:before, .slick-dots li button:before{
+                color: #ffffff;
+                font-size: 20px;
+            }
+            .slick-dots{
+                bottom: -47px;
+            }
+            .statformblock .row{
+                align-items: center;
+                flex-direction: row-reverse;
+            }
+            .nrt{
+                margin-top: 10px;
+            }
+            form button{
+                width: 100%;
+            }
+            .gallery_inner{
+                grid-template-rows: repeat(9, 3vw) !important;
+            }
+            .floatingInput{
+                color: rgb(25, 25, 25);
+            }
+            .contbl{
+                background: #00367F;
+                color: #ffffff;
+                padding: 22px;
+                display: flex;
+                flex-direction: column;
+                gap: 22px;
+            }
+            .contbl--item{
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                font-weight: 700;
+            }
+            .contbl--item a{
+                color: inherit;
+                text-decoration: none;
+            }
+            .contbl--item_icon{
+                background-image: linear-gradient(to top, #160651, #261357, #34205c, #402d62, #4b3a67);
+                border-radius: 0%;
+                padding:  10px;
+            }
+            .contbl--item_icon i{
+                color: #ffffff;
+                font-size: 26px
+            }
+            .contbl--item_icon text{
+                font-size: 18px;
+            }
+            .politblock{
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+            }
+
+
+
+
+            .galleryGrid-block {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      grid-template-rows: repeat(6, 5vw);
+      grid-gap: 1.5rem;
+      width: 100%;
+    }
+    .galleryGrid__picture {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 0px;
+    }
+    .galleryGrid-list--1 {
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 1;
+      grid-row-end: 4;
+    }
+    .galleryGrid-list--2 {
+      grid-column-start: 5;
+      grid-column-end: 7;
+      grid-row-start: 1;
+      grid-row-end: 7;
+
+    }
+    .galleryGrid-list--3 {
+      grid-column-start: 7;
+      grid-column-end: 9;
+      grid-row-start: 1;
+      grid-row-end: 7;
+    }
+    .galleryGrid-list--4 {
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 4;
+      grid-row-end: 7;
+    }
+            .ourPersonnel{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 47px;
+      justify-content: center;
+  }
+  .ourPersonnel--item__profileog--details{
+      width: 29%;
+  }
+  .ourPersonnel--item_image{
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+  }
+  .ourPersonnel--item_image img{
+      width: 100%;
+      height: 325px;
+      object-fit: cover;
+      transition: all 200ms ease-in-out;
+  }
+  .ourPersonnel--item_image img:hover{
+      transition: all 200ms ease-in-out;
+      transform: scale(1.1);
+  }
+  .ourPersonnel--item_content{
+      text-align: start;
+      margin-top: 29px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      border-top: 0px solid #00367F;
+      border-bottom: 0px solid #00367F;
+  }
+  .ourPersonnel--item_content h3{
+      font-size: 26px;
+  }
+  .ourPersonnel--item_content h5{
+      font-size: 18px;
+  }
+  @media(max-width:768px){
+      .ourPersonnel--item__profileog--details{
+          width: 100%;
+      }
+  }
+            .statistisc-wrap{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+  }
+  .statistisc-wrap--item{
+      background: rgba(255,255,255,0.5); color: #222;
+      text-align: center;
+      padding: 22px;
+      border-radius: 0px;
+  }
+  .statistisc-wrap--item p{
+      font-size: 18px;
+  }
+  .statistisc-wrap--item span{
+      font-weight: 700;
+      font-size: 23px;
+  }
+            .comments-block__item{
+      text-align: start;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 10px;
+  }
+  .comments-block__item i{
+      font-size: 41px;
+  }
+  .comments-block__item > div{
+      font-size: 23px;
+  }
+  .comments-block__item > div span{
+      font-size: 20px;
+      opacity: 0.8;
+  }
+
+           
+            .inner--background__black, 
+            .header-navigation {
+                background-color: #e48900db;
+            }
+            .inner--background__black-two {
+                background-color: #44000Ddb;
+            }
+       
+            .content-block {
+                word-break: break-all;
+                padding: 119px 0;
+            }
+
+            .content-block li {
+            list-style: disc;
+            margin: 0 15px;
+            padding:  9px 0;
+            }
+            .content-block p {
+            padding:  9px 0;
+            }
+
+            @media (max-width: 992px){
+                .header-box--logo h2{
+                    font-size: 20px;
+                }
+                .header-box .row, .header-box--logo{
+                    flex-direction: column;
+                    gap: 20px;
+                }
+                .header-box--logo, .header-box--phone{
+                    justify-content: center;
+                }
+                .header-content-info h2{
+                    font-size: 28px;
+                }
+                .static--box ul{
+                    font-size: 24px;
+                }
+                .main--block .row{
+                    flex-direction: column;
+                    gap: 30px;
+                }
+            }
+            @media(max-width: 760px){
+                .main--block__picture img {
+                    height: auto;
+                }
+                .bigPadding{
+                    padding-top: 60px;
+                    padding-bottom: 60px;
+                }
+                .maincont{
+                    flex-direction: column !important;
+                    gap: 30px;
+                }
+                .maincont iframe{
+                    height: 300px;
+                }
+
+            }
+            @media(max-width: 480px){
+                .header-content-info h2{
+                    font-size: 20px;
+                }
+                .static--box ul, .worktime--box__count{
+                    font-size:18px;
+                    flex-direction: column;
+                }
+            }
+
+        </style>
+         
+        
+        </head>
+
+        <body>
+
+            
+
+            <div class="header-box">
+                <div class="container">
+                    <div class="row">
+                        <div class="col header-box--logo">
+                            <img src="logo-icon.svg" alt="">
+                            <h2>Biteitorray</h2>
+                        </div>
+                        <div class="col header-box--navi">
+                            <div class="navigation">
+                                <div><a href="./#rev">Reviews</a></div>
+                                <div><a href="./#worker">Our People</a></div>
+                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+
+<div class="container pad-div">
+    <div class="content-block">
+        <div><div class="privacy-policy-wrapper">
+  <section class="introduction" id="privacy-policy-introduction">
+    <p>
+      This Privacy Policy for Biteitorray, effective as of 05/25/2026, outlines our comprehensive approach to managing your personal and non-personal data. We are dedicated to ensuring a secure and transparent experience as you interact with our services. Within this document, you will find detailed explanations of the types of information we gather, how it is utilized, and your specific rights concerning the access, alteration, and removal of your data. Our practices strictly adhere to relevant United States data privacy legislation, including, but not limited to, the California Consumer Privacy Act (CCPA). We strongly recommend a thorough review of this policy to fully understand our commitment to protecting your privacy.
+    </p>
+    <p>
+      The subsequent sections of this policy offer an in-depth look into every aspect of our data handling procedures. As you proceed, you will discover how we employ industry-leading standards and robust security protocols to safeguard your information. Whether you are an existing client or considering our services, comprehending your rights and our operational practices is paramount.
+    </p>
+  </section>
+
+  <section class="data-collection" id="privacy-policy-data-collection">
+    <h2>Information We Gather</h2>
+    <p>
+      To deliver an optimized and tailored service experience, Biteitorray may collect various types of information when you engage with our website and offerings. The categories of personal data we may obtain include, but are not restricted to, the following:
+    </p>
+    <ul>
+      <li class="data-item">Personal identifiers such as your full name, email address, contact telephone number, and postal address.</li>
+      <li class="data-item">Demographic details, including your age, gender, and expressed preferences.</li>
+      <li class="data-item">Transaction-related information generated through your use of our services, such as account activity and service history.</li>
+      <li class="data-item">Technical data pertaining to your device and online interactions, including your IP address, browser specifics, and operating system.</li>
+      <li class="data-item">Any additional data you willingly provide through submission forms, surveys, or direct communication with our client support team.</li>
+    </ul>
+    <p>
+      We process all collected information with the utmost regard for your privacy. While certain data collection is essential for service optimization, we are committed to maintaining transparency in our methods and ensuring that no unnecessary or excessive personal data is ever accumulated.
+    </p>
+  </section>
+
+  <section class="data-usage" id="privacy-policy-data-usage">
+    <h2>How We Utilize Your Data</h2>
+    <p>
+      The information we acquire is exclusively used for legitimate purposes aimed at enhancing your experience with Biteitorray. Our utilization of your data encompasses:
+    </p>
+    <ul>
+      <li class="usage-item">Providing and maintaining the services you have requested, ensuring their proper functionality.</li>
+      <li class="usage-item">Customizing your experience and delivering content, promotions, and services relevant to your interests.</li>
+      <li class="usage-item">Guaranteeing secure transactions and communications across our platforms.</li>
+      <li class="usage-item">Improving our services through the analysis of usage patterns and user feedback, focusing on technical and operational advancements.</li>
+      <li class="usage-item">Fulfilling legal obligations, including responding to legitimate requests from public authorities or enforcing our contractual agreements.</li>
+      <li class="usage-item">Sending you occasional updates on policy revisions, news, or marketing communications, provided you have granted consent for such outreach.</li>
+    </ul>
+    <p>
+      Each instance of data processing adheres to stringent standards for data integrity and confidentiality. Our goal in processing your data is to ensure you receive the highest caliber of service and that your interactions with us are both secure and efficient.
+    </p>
+  </section>
+
+  <section class="data-sharing" id="privacy-policy-data-sharing">
+    <h2>Disclosing Your Information to External Parties</h2>
+    <p>
+      We acknowledge the critical importance of safeguarding your personal information. Consequently, we share your data with third parties only under strictly defined circumstances, which include:
+    </p>
+    <ul>
+      <li class="sharing-item">When it becomes necessary to engage third-party service providers to perform specific functions on our behalf, such as analytics, payment processing, or customer support. These providers are contractually bound to uphold our privacy standards.</li>
+      <li class="sharing-item">If a legal or regulatory mandate compels us to disclose your data to appropriate authorities.</li>
+      <li class="sharing-item">In scenarios involving corporate restructuring, such as a merger, acquisition, or asset sale, which may necessitate the transfer of your data to the acquiring entity, contingent upon that entity agreeing to abide by our privacy policy and maintain data confidentiality.</li>
+    </ul>
+    <p>
+      We categorically state that we do not sell your personal information to third parties for any commercial purposes. All processing or transmission of your data to external partners is managed under rigorous contractual agreements to ensure your privacy remains fully protected.
+    </p>
+  </section>
+
+  <section class="data-access" id="privacy-policy-data-access">
+    <h2>Your Rights: Access, Rectification, and Erasure of Personal Data</h2>
+    <p>
+      At Biteitorray, we are firm believers in transparent data practices concerning the personal data we gather from you. We affirm your right to be informed about the data we hold and to request its modification or deletion as needed. You may exercise your rights regarding your personal data as follows:
+    </p>
+    <ul>
+      <li class="rights-item">Right to Access: You are entitled to request a copy of the personal data we maintain about you. Following identity verification, we will furnish you with a comprehensive overview of the data processing activities involving your information.</li>
+      <li class="rights-item">Right to Rectification: Should any of your personal data be inaccurate or incomplete, we commit to promptly updating or correcting such information upon receiving your request. Accurate and current data is crucial for the optimal functioning of our services.</li>
+      <li class="rights-item">Right to Erasure (Deletion): In compliance with applicable laws, such as the California Consumer Privacy Act, you possess the right to request the deletion of your personal data from our records. We will assess your request and, where legally permissible, securely remove your data. Please note that certain legal obligations may require us to retain specific information for a defined period.</li>
+      <li class="rights-item">Right to Opt-out: You may also choose to opt-out of receiving non-essential communications from us. Such opt-out requests will be processed promptly, although certain transactional communications necessary for service operation may still be sent.</li>
+    </ul>
+    <p>
+      To initiate requests for access, correction, or deletion of your personal data, please follow the instructions available through our dedicated service portal. We strive to process all requests expeditiously and in accordance with relevant laws. Our commitment is to foster confidence in our data management practices and empower you with control over your personal information.
+    </p>
+  </section>
+
+  <section class="data-retention" id="privacy-policy-data-retention">
+    <h2>Data Retention Period</h2>
+    <p>
+      We retain your personal data only for the duration necessary to provide our services to you or as mandated by law for record-keeping purposes. The specific retention period can vary depending on the nature of your engagement with Biteitorray, the objectives for which the data is used, and any prevailing legal requirements we must satisfy.
+    </p>
+    <p>
+      Once the purposes for data processing have been achieved, or upon receipt of a deletion request where no legal impediment exists, personal data will be securely deleted or de-identified. We regularly review our data retention protocols to ensure full compliance with both legal and operational imperatives.
+    </p>
+  </section>
+
+  
+
+  <section class="data-security" id="privacy-policy-data-security">
+    <h2>Measures for Data Security</h2>
+    <p>
+      The security and confidentiality of your personal data are paramount to us. At Biteitorray, we implement a comprehensive array of security protocols designed to shield your information from unauthorized access, alteration, disclosure, or destruction. These safeguards include:
+    </p>
+    <ul>
+      <li class="security-item">Advanced encryption methods for data transmission and storage, ensuring your personal details are protected during electronic transfer.</li>
+      <li class="security-item">Rigorous access controls, encompassing both physical and digital safeguards, to ensure only authorized personnel can access your data.</li>
+      <li class="security-item">Ongoing security assessments and updates to our technological infrastructure, thereby maintaining peak protection against potential threats.</li>
+      <li class="security-item">Deployment of industry-standard firewalls and intrusion detection systems to monitor and counteract any unauthorized access attempts to our systems.</li>
+    </ul>
+    <p>
+      Despite these extensive security measures, it is important to understand that no online data transmission or storage method is entirely foolproof. In the unlikely event of a security breach, we are prepared to take decisive action to mitigate the impact and will promptly notify you and relevant authorities, in full compliance with applicable legal mandates.
+    </p>
+  </section>
+
+  <section class="legal-compliance" id="privacy-policy-legal-compliance">
+    <h2>Legal Framework and Regulatory Adherence</h2>
+    <p>
+      Our privacy practices have been developed in strict accordance with the legal frameworks governing data protection and privacy within the United States. Specifically, elements of our policy are harmonized with the California Consumer Privacy Act (CCPA), which grants California residents distinct rights regarding the access, correction, and deletion of their personal data.
+    </p>
+    <p>
+      While our operations are primarily governed by United States jurisdiction, we continuously monitor developments in global legal requirements and best practices in data protection. This vigilance ensures that, should regulations like the European General Data Protection Regulation (GDPR), the Brazilian General Data Protection Law (LGPD), or other similar international standards become applicable, we will adapt our processes accordingly. Currently, however, our main focus for compliance remains with specific United States legislation.
+    </p>
+    <p>
+      The legal grounds for processing your personal data include obtaining your explicit consent, fulfilling contractual obligations with you, adhering to legal mandates, and pursuing legitimate interests that do not infringe upon your fundamental rights. We are committed to ensuring that every data processing activity is conducted in a fair, lawful, and transparent manner.
+    </p>
+  </section>
+
+  <section class="policy-updates" id="privacy-policy-updates">
+    <h2>Revisions to This Privacy Policy</h2>
+    <p>
+      We reserve the right to amend and update this Privacy Policy periodically. Such modifications will become effective immediately upon the posting of the revised policy on our website. Your continued engagement with our services after any changes signifies your acceptance of the updated terms. We advise you to review this policy regularly to remain informed about how we protect and manage your personal information.
+    </p>
+    <p>
+      Should any substantial changes be made that impact your rights concerning your personal data, we will notify you promptly through appropriate channels as required by law. Your confidence in our responsible management of your personal data remains our foremost priority.
+    </p>
+  </section>
+
+  <section class="user-responsibilities" id="privacy-policy-user-responsibilities">
+    <h2>Your Role in Data Protection</h2>
+    <p>
+      While we are dedicated to ensuring the security and proper handling of your personal data, you also have a shared responsibility in protecting your information. We encourage you to:
+    </p>
+    <ul>
+      <li class="responsibility-item">Exercise prudence when sharing sensitive information online.</li>
+      <li class="responsibility-item">Regularly update your account credentials and employ robust, distinct passwords.</li>
+      <li class="responsibility-item">Review and adjust your privacy settings on our website as necessary.</li>
+      <li class="responsibility-item">Promptly inform us of any unauthorized access or suspicious activity related to your account.</li>
+    </ul>
+    <p>
+      By adhering to these practices, you contribute to maintaining a safe and secure environment for all users of Biteitorray.
+    </p>
+  </section>
+
+  <section class="contact-inquiries" id="privacy-policy-contact-inquiries">
+    <h2>Questions and Further Clarification</h2>
+    <p>
+      We welcome any questions or requests for clarification regarding our privacy practices and this policy. Should you require additional details on any aspect of our data collection, usage, or management procedures outlined herein, please utilize our designated channels for privacy-related inquiries. We are committed to addressing your concerns in accordance with applicable data protection laws and ensuring your rights are fully honored.
+    </p>
+    <p>
+      Your trust and confidence are invaluable to us, and we aim to resolve any issues you may have both promptly and effectively. Although direct contact information is not provided within this document, rest assured that all privacy-related inquiries are handled with the utmost care and professionalism.
+    </p>
+  </section>
+
+  <section class="final-remarks" id="privacy-policy-final-remarks">
+    <h2>Concluding Statement</h2>
+    <p>
+      At Biteitorray, we acknowledge the profound importance of transparency, security, and user control when it comes to your personal information. This privacy policy embodies our dedication to safeguarding your data, providing you with clear and accessible information on how we manage your personal details, and offering robust mechanisms for data access, correction, or deletion. We continuously strive to align our practices with evolving technological advancements and regulatory mandates, with your privacy remaining at the forefront of our endeavors.
+    </p>
+    <p>
+      We extend our gratitude for entrusting us with your information and pledge to uphold an exemplary standard of care throughout our relationship with you. Should you have any concerns regarding this policy or our data handling practices, we encourage you to reach out through the specified channels. Your ongoing support is deeply valued, and we look forward to continuing to deliver services that are both exceptional and secure.
+    </p>
+    <p>
+      By utilizing our services, you confirm that you have read, comprehended, and consented to the terms stipulated in this privacy policy. This document stands as a dynamic declaration of our commitment to privacy and will be continually refined to meet the highest benchmarks of data protection.
+    </p>
+  </section>
+</div></div>
+    </div>
+</div>
+
+
+
+
+            <div class="middlePadding cont-div profileog--details" id="contact">
+                <div class="container">
+                    <div class="row flex-column maincont">
+                        <div class="col contbl wow slideInLeft" data-wow-duration="1.5s">
+                            
+                            <div class="contbl--item">
+                                <div class="contbl--item_icon"><i class="bi bi-info"></i></div>
+                                <div class="contbl--item_text politblock">
+                                    <a href="privacy.html" target="_blank">Privacy policy</a>
+                                    <a href="terms-of-service.html" target="_blank">Terms & Conditions</a>
+                                    <a href="legal-disclaimer.html" target="_blank">Disclaimer</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+
+
+
+            <script type="text/javascript" src="files-src/javascript/wow.min.js"></script>
+            <script type="text/javascript" src="files-src/javascript/fancybox.js"></script>
+            <script type="text/javascript" src="files-src/javascript/jquery.fancybox.js"></script>
+            <script type="text/javascript" src="files-src/javascript/slick.js"></script>
+        
+
+
+        <script>
+            let count = 5;
+            if(count != 4){
+                new WOW().init();
+            }
+
+            $('.slide-partners').slick({
+                dots: true,
+                infinite: true,
+                speed: 300,
+                slidesToShow: count,
+                arrows: false,
+                autoplay: true,
+                autoplaySpeed: 2000,
+                responsive: [
+                    {
+                    breakpoint: 1024,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1,
+                        infinite: true,
+                        dots: true
+                    }
+                    },
+                    {
+                    breakpoint: 600,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 2
+                    }
+                    },
+                    {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 2
+                    }
+                    }
+                ]
+                });
+        </script>
+
+        
+
+</body>
+</html>

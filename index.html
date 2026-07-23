@@ -1,0 +1,980 @@
+
+
+
+<!DOCTYPE html>
+<html>
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="files-src/javascript/jquery.min.js"></script>
+        <title>Biteitorray — Production of bakery products</title>
+        <meta property="og:title" content="Biteitorray — Production of bakery products" />
+        <meta property="og:image" content="uploads/07-05-2026/real_bread_production_032a6_1.png"/>
+        
+        <meta property="og:description" content="Fresh bread is more than just a simple treat. Behind every loaf, bun, baguette, or fragrant pastry.">
+        <meta name="description" content="Fresh bread is more than just a simple treat. Behind every loaf, bun, baguette, or fragrant pastry.">
+        <link rel="stylesheet" href="files-src/style/bootstrap.css">
+        <link rel="stylesheet" href="files-src/style/jquery.fancybox.css">
+        <link rel="stylesheet" href="files-src/style/bootstrap-icons.css">
+        <link rel="stylesheet" href="files-src/style/slick.css">
+        <link rel="stylesheet" href="files-src/style/slick-theme.css">
+        <link rel="stylesheet" href="files-src/style/animate.css">
+         
+        <link href="https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Calistoga&display=swap" rel="stylesheet">
+        <link rel="shortcut icon" href="logo-icon.svg" type="image/x-icon">
+
+        <style>
+            * > button{
+                outline: none;
+                border: none;
+                background: inherit;
+                }
+                .but1{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                will-change: box-shadow,transform;
+                background: radial-gradient( 100% 100% at 100% 0%, #89E5FF 0%, #5468FF 100% );
+                box-shadow: 0px 2px 4px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px rgb(58 65 111 / 50%);
+                padding: 0 10px;
+                border-radius: 6px;
+                color: #fff;
+                min-height: 48px;
+                line-height: 44px;
+                font-size: 16px;
+                text-shadow: 0 1px 0 rgb(0 0 0 / 40%);
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                }
+
+                .but1:hover {
+                    box-shadow: 0px 4px 8px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #3c4fe0;
+                    transform: translateY(-2px);
+                    color: #fff;
+                }
+                .but1:active{
+                    box-shadow: inset 0px 3px 7px #3c4fe0;
+                    transform: translateY(2px);
+                }
+                .but2{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                will-change: box-shadow,transform;
+                background: #FCFCFD;
+                box-shadow: 0px 2px 4px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #d6d6e7;
+                min-height: 48px;
+                line-height: 48px;
+                padding: 0 10px;
+                font-size: 16px;
+                border-radius: 6px;
+                color: #36395a;
+                transition: box-shadow 0.15s ease,transform 0.15s ease;
+                }
+                .but2:hover {
+                    box-shadow: 0px 4px 8px rgb(45 35 66 / 40%), 0px 7px 13px -3px rgb(45 35 66 / 30%), inset 0px -3px 0px #d6d6e7;
+                    transform: translateY(-2px);
+                }
+                .but2:active{
+                    box-shadow: inset 0px 3px 7px #d6d6e7;
+                    transform: translateY(2px);
+                }
+                .but3{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                font-weight: 400;
+                color: #fff;
+                font-size: 14px;
+                min-height: 38px;
+                padding: 10px 24px;
+                border-radius: 50px;
+                background-image: linear-gradient(180deg,#7c8aff,#3c4fe0);
+                box-shadow: 0 4px 11px 0 rgb(37 44 97 / 15%), 0 1px 3px 0 rgb(93 100 148 / 20%);
+                transition: all .2s ease-out;
+                }
+                .but3:hover{
+                    box-shadow: 0 8px 22px 0 rgb(37 44 97 / 15%), 0 4px 6px 0 rgb(93 100 148 / 20%);
+                    color: #fff;
+                }
+                .but4{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                font-size: 16px;
+                text-decoration: none;
+                line-height: 1;
+                position: relative;
+                padding: 10px;
+                background: #1abebf;
+                background-image: linear-gradient(122deg,#37e0e0,#1abebe);
+                background-size: 300px,300px,100%;
+                color: #fff;
+                border-bottom: 5px solid #ffc600;
+                box-shadow: 0 0 3px 3px rgb(0 0 0 / 5%);
+                text-shadow: 0 0 3px rgb(0 0 0 / 30%);
+                transition: all .3s;
+                }
+                .but4:hover{
+                    box-shadow: 0 0 3px 3px rgb(0 0 0 / 8%);
+                    color: #fff;
+                }
+                .but5{
+                display: inline-block;
+                outline: 0;
+                cursor: pointer;
+                border: none;
+                padding: 0 10px;
+                min-height: 45px;
+                line-height: 45px;
+                border-radius: 7px;
+                background-color: #0070f3;
+                color: white;
+                font-weight: 400;
+                font-size: 16px;
+                box-shadow: 0 4px 14px 0 rgb(0 118 255 / 39%);
+                transition: background 0.2s ease,color 0.2s ease,box-shadow 0.2s ease;
+                }
+                .but5:hover{
+                    background: rgba(0,118,255,0.9);
+                    box-shadow: 0 6px 20px rgb(0 118 255 / 23%);
+                    color: #fff;
+                }
+                .but6{
+                display: inline-block;
+                outline: 0;
+                cursor: pointer;
+                border-radius: 6px;
+                border: 2px solid #ff4742;
+                color: #fff;
+                background-color: #ff4742;
+                padding: 10px;
+                box-shadow: rgba(0, 0, 0, 0.07) 0px 2px 4px 0px, rgba(0, 0, 0, 0.05) 0px 1px 1.5px 0px;
+                font-weight: 400;
+                font-size: 16px;
+                min-height: 42px;
+                }
+                .but6:hover{
+                    background: 0 0;
+                    color: #ff4742;
+                }
+
+                .but7{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                font-size: 16px;
+                font-weight: 400;
+                color: #fff;
+                cursor: pointer;
+                background-image: linear-gradient(to right,#e052a0,#f15c41)!important;
+                border-radius: 3px;
+                padding: 16px 18px 10px;
+                white-space: nowrap;
+                }
+                .but7:hover {
+                    background-color: #e6375a;
+                    background-image: none!important;
+                    color: #fff;
+                }
+                .but8{
+                    display: inline-block;
+                    outline: 0;
+                    border: none;
+                    cursor: pointer;
+                    padding: 0 10px;
+                    border-radius: 50px;
+                    min-width: 200px;
+                    padding: 15px;
+                    text-align: center;
+                    font-size: 16px;
+                    background-color: #fd0;
+                    font-weight: 400;
+                    color: #222;
+                }
+                .but8:hover{
+                color: #fff;
+                }
+                .but9{
+                display: inline-block;
+                outline: 0;
+                text-align: center;
+                cursor: pointer;
+                padding: 10px 30px;
+                border: 0;
+                color: #fff;
+                font-size: 16px;
+                background: #00d301;
+                background: -webkit-linear-gradient(-196deg,#00d301,#36c275 50%,#00a562);
+                background: -webkit-linear-gradient(164deg,#00d301,#36c275 50%,#00a562);
+                background: linear-gradient(286deg,#00d301,#36c275 50%,#00a562);
+                line-height: 30px;
+                font-weight: 400;
+                transition: background,color .1s ease-in-out;
+                }
+                .but10{
+                display: inline-block;
+                outline: 0;
+                border: 0;
+                cursor: pointer;
+                background-color: white;
+                border-radius: 4px;
+                padding: 8px 10px;
+                font-size: 16px;
+                font-weight:400;
+                color: rgb(43, 108, 176);
+                border: 1px solid rgb(66, 153, 225);
+                line-height: 26px;
+                }
+
+              .form-floating>label{
+                color: #333;
+              }
+            body{
+                font-family: 'Yantramanav', sans-serif !important;
+                direction: ltr;
+                font-size: 16px;
+                margin: 0;
+                line-height: 1.5;
+                background-image: linear-gradient(to bottom, #160651, #002d71, #004d8a, #006d9b, #228ca8);
+                min-height: 1500px;
+                color: #ffffff;
+            }
+            .pad-div {
+                padding: 119px 0px;
+            }
+            .pad-2 {
+                padding-top: 67px;
+            }
+            .main--block {
+                overflow: hidden;
+            }
+            .statformblock {
+                overflow: hidden;
+            }
+            .cont-div  {
+                overflow: hidden;
+            }
+            .com-pad {
+                overflow: hidden;
+            }
+            :root{
+                --colorOne: #00367F;
+                --colorSecond: #160651;
+            }
+            .info-form {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+            .input-formbox-element{
+                display: block;
+                width: 100%;
+                padding: 10px;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 1.5;
+                color: #212529;
+                background-color: #fff;
+                background-clip: padding-box;
+                border: 1px solid #ced4da;
+                -webkit-appearance: none;
+                -moz-appearance: none;
+                appearance: none;
+                border-radius: 0.25rem;
+                transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+            }
+            .textarea-formbox-element{
+                width: 100%;
+                border: 1px solid #ced4da;
+                border-radius: 0.25rem;
+                padding: 10px;
+                font-size: 16px;
+                font-weight: 700;
+            }
+            .header-box{
+                padding: 22px 0px;
+                width: 100%;
+            }
+            .header-box .row{
+                align-items: center;
+            }
+            .header-box--logo{
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                justify-content: start;
+            }
+            .header-box--logo img{
+                max-width: 50px;
+            }
+            .header-box--logo h2{
+                font-family: 'Calistoga', sans-serif;
+                font-size: 34px;
+                margin: 0;
+                color: #ffffff;
+            }
+            .navigation{
+                display: flex;
+                gap: 22px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            .navigation a{
+                color: #ffffff;
+                text-decoration: none;
+                font-size: 18px;
+                font-weight:900;
+                transition: opacity 200ms ease-in-out;
+                text-transform: uppercase;
+            }
+            .navigation a:hover{
+                opacity: 0.7;
+                transition: opacity 200ms ease-in-out;
+            }
+            .header-box--phone{
+                display: flex;
+                justify-content: end;
+            }
+            .header-box--phone a{
+                text-decoration: none;
+            }
+            .header_fixed {
+                position: fixed;
+                left: 0;
+                top: 0;
+                background-image: linear-gradient(to bottom, #160651, #002d71, #004d8a, #006d9b, #228ca8);
+                box-shadow: 0px 0px 7px #606060;
+                z-index: 99999;
+            }
+            .bigPadding{
+                padding-top: 152px;
+                padding-bottom: 152px;
+            }
+            .middlePadding{
+                padding-top: 119px;
+                padding-bottom: 119px;
+            }
+            .header-content-info{
+                display: flex;
+                flex-direction: column-reverse;
+                align-items: center;
+                text-align: center;
+                gap: 47px;
+                color: #ffffff;
+            }
+            .header-content-info h2{
+                font-size: 41px;
+            }
+            .static--box ul{
+                margin: 0;
+                padding: 0;
+                display: flex;
+                gap: 30px;
+                font-size: 23px
+            }
+            .static--box li{
+                list-style: none;
+            }
+            .static--box li span{
+                font-weight: 900;
+            }
+            .worktime--box h5{
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+            .worktime--box__count{
+                display: flex;
+                gap: 22px;
+                font-size: 18px;
+            }
+            .worktime--box__count span{
+                font-weight: 900;
+            }
+            .hbut{
+                text-decoration: none;
+                max-width: 600px;
+                width: 100%;
+            }
+            .main--block__media{
+                display: flex;
+                flex-direction: column;
+                gap: 47px;
+            }
+            .main--block__picture{
+                display: flex;
+                justify-content: center;
+            }
+            .main--block__picture img{
+                height: 433px;
+                object-fit: contain;
+                max-width: 100%;
+            }
+            .main--block__content h1{
+                font-weight: 700;
+                font-size: 23px;
+                margin-bottom: 22px;
+            }
+            .title-section{
+                margin-bottom: 47px;
+                text-align: center;
+                font-size: 26px;
+                font-weight: 700;
+                text-capitalize: text-uppercase;
+            }
+            .slide-partners{
+                direction: ltr !important;
+            }
+            .slide-partners__box{
+                display: flex;
+                height: 100%;
+                align-items: center;
+                justify-content: center;
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+            .slide-partners__box img{
+                max-width: 100%;
+            }
+            .slick-dots li.slick-active button:before, .slick-dots li button:before{
+                color: #ffffff;
+                font-size: 20px;
+            }
+            .slick-dots{
+                bottom: -47px;
+            }
+            .statformblock .row{
+                align-items: center;
+                flex-direction: row-reverse;
+            }
+            .nrt{
+                margin-top: 10px;
+            }
+            form button{
+                width: 100%;
+            }
+            .gallery_inner{
+                grid-template-rows: repeat(9, 3vw) !important;
+            }
+            .floatingInput{
+                color: rgb(25, 25, 25);
+            }
+            .contbl{
+                background: #00367F;
+                color: #ffffff;
+                padding: 22px;
+                display: flex;
+                flex-direction: column;
+                gap: 22px;
+            }
+            .contbl--item{
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                font-weight: 700;
+            }
+            .contbl--item a{
+                color: inherit;
+                text-decoration: none;
+            }
+            .contbl--item_icon{
+                background-image: linear-gradient(to top, #160651, #261357, #34205c, #402d62, #4b3a67);
+                border-radius: 0%;
+                padding:  10px;
+            }
+            .contbl--item_icon i{
+                color: #ffffff;
+                font-size: 26px
+            }
+            .contbl--item_icon text{
+                font-size: 18px;
+            }
+            .politblock{
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+            }
+
+
+
+
+            .galleryGrid-block {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      grid-template-rows: repeat(6, 5vw);
+      grid-gap: 1.5rem;
+      width: 100%;
+    }
+    .galleryGrid__picture {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 0px;
+    }
+    .galleryGrid-list--1 {
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 1;
+      grid-row-end: 4;
+    }
+    .galleryGrid-list--2 {
+      grid-column-start: 5;
+      grid-column-end: 7;
+      grid-row-start: 1;
+      grid-row-end: 7;
+
+    }
+    .galleryGrid-list--3 {
+      grid-column-start: 7;
+      grid-column-end: 9;
+      grid-row-start: 1;
+      grid-row-end: 7;
+    }
+    .galleryGrid-list--4 {
+      grid-column-start: 1;
+      grid-column-end: 5;
+      grid-row-start: 4;
+      grid-row-end: 7;
+    }
+            .ourPersonnel{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 47px;
+      justify-content: center;
+  }
+  .ourPersonnel--item__profileog--details{
+      width: 29%;
+  }
+  .ourPersonnel--item_image{
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+  }
+  .ourPersonnel--item_image img{
+      width: 100%;
+      height: 325px;
+      object-fit: cover;
+      transition: all 200ms ease-in-out;
+  }
+  .ourPersonnel--item_image img:hover{
+      transition: all 200ms ease-in-out;
+      transform: scale(1.1);
+  }
+  .ourPersonnel--item_content{
+      text-align: start;
+      margin-top: 29px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      border-top: 0px solid #00367F;
+      border-bottom: 0px solid #00367F;
+  }
+  .ourPersonnel--item_content h3{
+      font-size: 26px;
+  }
+  .ourPersonnel--item_content h5{
+      font-size: 18px;
+  }
+  @media(max-width:768px){
+      .ourPersonnel--item__profileog--details{
+          width: 100%;
+      }
+  }
+            .statistisc-wrap{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+  }
+  .statistisc-wrap--item{
+      background: rgba(255,255,255,0.5); color: #222;
+      text-align: center;
+      padding: 22px;
+      border-radius: 0px;
+  }
+  .statistisc-wrap--item p{
+      font-size: 18px;
+  }
+  .statistisc-wrap--item span{
+      font-weight: 700;
+      font-size: 23px;
+  }
+            .comments-block__item{
+      text-align: start;
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 10px;
+  }
+  .comments-block__item i{
+      font-size: 41px;
+  }
+  .comments-block__item > div{
+      font-size: 23px;
+  }
+  .comments-block__item > div span{
+      font-size: 20px;
+      opacity: 0.8;
+  }
+
+           
+            .inner--background__black, 
+            .header-navigation {
+                background-color: #e48900db;
+            }
+            .inner--background__black-two {
+                background-color: #44000Ddb;
+            }
+       
+            .content-block {
+                word-break: break-all;
+                padding: 119px 0;
+            }
+
+            .content-block li {
+            list-style: disc;
+            margin: 0 15px;
+            padding:  9px 0;
+            }
+            .content-block p {
+            padding:  9px 0;
+            }
+
+            @media (max-width: 992px){
+                .header-box--logo h2{
+                    font-size: 20px;
+                }
+                .header-box .row, .header-box--logo{
+                    flex-direction: column;
+                    gap: 20px;
+                }
+                .header-box--logo, .header-box--phone{
+                    justify-content: center;
+                }
+                .header-content-info h2{
+                    font-size: 28px;
+                }
+                .static--box ul{
+                    font-size: 24px;
+                }
+                .main--block .row{
+                    flex-direction: column;
+                    gap: 30px;
+                }
+            }
+            @media(max-width: 760px){
+                .main--block__picture img {
+                    height: auto;
+                }
+                .bigPadding{
+                    padding-top: 60px;
+                    padding-bottom: 60px;
+                }
+                .maincont{
+                    flex-direction: column !important;
+                    gap: 30px;
+                }
+                .maincont iframe{
+                    height: 300px;
+                }
+
+            }
+            @media(max-width: 480px){
+                .header-content-info h2{
+                    font-size: 20px;
+                }
+                .static--box ul, .worktime--box__count{
+                    font-size:18px;
+                    flex-direction: column;
+                }
+            }
+
+        </style>
+         
+        
+        </head>
+
+        <body>
+
+            
+
+            <div class="header-box">
+                <div class="container">
+                    <div class="row">
+                        <div class="col header-box--logo">
+                            <img src="logo-icon.svg" alt="">
+                            <h2>Biteitorray</h2>
+                        </div>
+                        <div class="col header-box--navi">
+                            <div class="navigation">
+                                <div><a href="./#rev">Reviews</a></div>
+                                <div><a href="./#worker">Our People</a></div>
+                                
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="header-content bigPadding">
+                <div class="container">
+                    <div class="row">
+                        <div class="col header-content-info">
+                            <h2>Welcome to Biteitorray, your trusted partner in the production of premium bakery products. We combine tradition and innovation to deliver fresh, delicious breads and pastries that satisfy every craving. Explore our wide range of baked goods crafted with care and quality ingredients to bring warmth and flavor to your table every day.</h2>
+                            <div class="static--box">
+                                <ul>
+                                    <li>Successfully completed projects:<span> 32547</span></li>
+                                    <li>Requests executed:<span> 2684</span></li>
+                                </ul>
+                            </div>
+                            <div class="worktime--box address__widgettl">
+                                <h5>Working hours:</h5>
+                                <div class="worktime--box__count">
+                                    <div>Monday - Friday: <span>9:00-19:00</span></div>
+                                    <div>Saturday - Sunday: <span>11:00-19:00</span></div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="main--block bigPadding">
+                <div class="container">
+                    <div class="row">
+                        <div class="col main--block__media flex-column wow slideInLeft" data-wow-duration="1.5s">
+                            <div class="main--block__picture">
+                                <img src="uploads/07-05-2026/real_bread_production_032a6_1.png" class="mpic" alt="Production of bakery products">
+                            </div>
+                            
+                            <div>
+                                <div class="galleryGrid-block">
+    <div class="galleryGrid-list--1 product__elementld">
+        <a href="" class="fanboxy" data-fancybox><img src="assets/images/thumb-aB0.jpg" alt="image 1" class="galleryGrid__picture"></a>
+    </div>
+    <div class="galleryGrid-list--2 product__elementld">
+        <a href="" class="fanboxy" data-fancybox><img src="assets/images/thumb-aB1.jpg" alt="image 2" class="galleryGrid__picture"></a>
+    </div>
+    <div class="galleryGrid-list--3 product__elementld">
+        <a href="" class="fanboxy" data-fancybox><img src="assets/images/thumb-aB2.jpg" alt="image 3" class="galleryGrid__picture"></a>
+    </div>
+    <div class="galleryGrid-list--4 product__elementld">
+        <a href="" class="fanboxy" data-fancybox><img src="assets/images/thumb-aB3.jpg" alt="image 4" class="galleryGrid__picture"></a>
+    </div>
+</div>
+                            </div>
+                            
+                        </div>
+                        <div class="col main--block__content wow slideInRight" data-wow-duration="1.5s">
+                            <h1>Production of bakery products</h1>
+                             
+                            <div><p>Fresh bread is more than just a simple treat. Behind every loaf, bun, baguette, or fragrant pastry lies a meticulously organized production process, attention to detail, and adherence to technology. <strong> Biteitorray </strong> specializes in bakery products, combining modern production methods with traditional baking principles. We pay attention to every stage—from raw material selection to finished product packaging—to ensure consistent quality and an attractive appearance.<span></span></p><p> Our work is based on the understanding that bread and baked goods are a daily part of our daily lives. This is why we strive to maintain high production standards, improve processes, and expand our product range, offering products for a variety of customer segments.</p><h2 style="text-align: center;"> Why choose  Biteitorray </h2><p> The company develops with a focus on reliability, quality, and long-term cooperation.</p><p> <strong>Our advantages:</strong></p><ul><li> ✔ Modern production lines.</li><li> ✔ Quality control at every stage.</li><li> ✔ Use of proven raw materials.</li><li> ✔ Constantly updating the range.</li><li> ✔ Compliance with sanitary and technological requirements.</li><li> ✔ Careful attention to packaging and storage of products.</li><li> ✔ Possibility of stable supplies.</li><li> ✔ Flexible approach to cooperation.</li></ul><p> We understand that the quality of bakery products is determined not only by the recipe, but also by the organization of the entire production process.</p><h2 style="text-align: center;"> Production process</h2><p> The production of bakery products is a sequence of interconnected stages, each of which plays an important role.</p><h3> Preparation of raw materials</h3><p> Before production begins, incoming ingredients are tested. Various types of flour, yeast, water, salt, and additional ingredients are used depending on the specific recipe.</p><p> Particular attention is paid to:</p><ul><li> quality of raw materials;</li><li> compliance with storage conditions;</li><li> preparation of ingredients;</li><li> dosing accuracy.</li></ul><p> This approach allows us to maintain the stability of product characteristics.</p><h3> Kneading the dough</h3><p> Kneading is one of the most important stages of production.</p><p> During this process the following are taken into account:</p><ul><li> mixing duration;</li><li> component temperature;</li><li> dough consistency;</li><li> features of the recipe;</li><li> the required structure of the future product.</li></ul><p> The use of modern equipment helps ensure the uniformity of the test mass and repeatability of results.</p><h3> Fermentation</h3><p> After preparation, the dough goes through a fermentation stage.</p><p> This process promotes:</p><ul><li> development of the structure;</li><li> formation of taste characteristics;</li><li> improving texture;</li><li> preparing the dough for further processing.</li></ul><p> Control of fermentation time and conditions allows maintaining the required technological parameters.</p><h3> Molding of products</h3><p> The next step is to give the dough the required shape.</p><p> Depending on the type of product, the following is manufactured:</p><ul><li> loaves;</li><li> buns;</li><li> baguettes;</li><li> bread of various shapes;</li><li> small-piece baked goods;</li><li> baked goods.</li></ul><p> Precision molding helps ensure a consistent appearance in every batch.</p><h3> Bakery</h3><p> It is during baking that products acquire their characteristic structure, color and aroma.</p><p> Controlled by:</p><ul><li> temperature conditions;</li><li> duration of the process;</li><li> heat distribution;</li><li> degree of product readiness.</li></ul><p> Modern furnaces make it possible to maintain stable production conditions for various types of products.</p><h3> Cooling and packaging</h3><p> After baking is complete, the products undergo a cooling stage.</p><p> Then the following are performed:</p><ul><li> visual inspection;</li><li> sorting;</li><li> package;</li><li> preparation for transportation.</li></ul><p> Properly organized packaging helps preserve the appearance of products and ensure ease of storage.</p><h2 style="text-align: center;"> Product range</h2><p>  Biteitorray  produces a wide range of bakery products.</p><p> The range may include:</p><ul><li> classic white bread;</li><li> rye bread;</li><li> grain bread;</li><li> loaves;</li><li> baguettes;</li><li> buns;</li><li> sweet pastries;</li><li> puff pastries;</li><li> products with various fillings;</li><li> mini-baked goods;</li><li> bread for daily consumption;</li><li> holiday baking.</li></ul><p> The range is regularly updated to reflect current trends and market needs.</p><h2 style="text-align: center;"> Quality control</h2><p> Quality is an important part of production activities.</p><p> During the manufacturing process the following is controlled:</p><ul><li> compliance with the recipe;</li><li> appearance of products;</li><li> crumb structure;</li><li> form;</li><li> color;</li><li> integrity of packaging;</li><li> compliance with production requirements.</li></ul><p> A systematic approach allows us to maintain uniform standards in product production.</p><h2 style="text-align: center;"> Modern equipment</h2><p> Technological solutions are used in production that ensure high precision in performing operations.</p><p> The equipment is used for:</p><ul><li> preparation of raw materials;</li><li> kneading the dough;</li><li> dividing workpieces;</li><li> molding;</li><li> proofing;</li><li> baking;</li><li> cooling;</li><li> packaging.</li></ul><p> Automation of individual processes helps maintain consistent product quality regardless of production volume.</p><h2 style="text-align: center;"> Individual approach</h2><p> Each cooperation project has its own characteristics.</p><p> <strong> Biteitorray </strong> strives to take into account:</p><ul><li> required volume of supplies;</li><li> features of the assortment;</li><li> packaging requirements;</li><li> production schedule;</li><li> logistical features.</li></ul><p> This approach facilitates comfortable interaction with partners and the efficient organization of production processes.</p><h2 style="text-align: center;"> Production culture</h2><p> High-quality baking begins with a responsible approach to every stage of work.</p><p> We pay attention to:</p><ul><li> organization of work processes;</li><li> personnel training;</li><li> compliance with sanitary standards;</li><li> equipment maintenance;</li><li> improvement of production technologies;</li><li> accuracy in performing each operation.</li></ul><p> An integrated approach allows us to maintain a high level of production on a continuous basis.</p><h2 style="text-align: center;"> Development of production</h2><p> The company is constantly working to improve its capabilities.</p><p> Key development areas include:</p><ul><li> expansion of product range;</li><li> implementation of new technologies;</li><li> optimization of production processes;</li><li> equipment modernization;</li><li> increasing the efficiency of production;</li><li> improving logistics solutions.</li></ul><p> This helps to adapt to market changes and maintain stable operation of the enterprise.</p><h2 style="text-align: center;"> Collaboration with  Biteitorray </h2><p>  Biteitorray  is open to long-term collaboration with retailers, catering establishments, corporate clients, and other partners interested in high-quality bakery products.</p><p> We value responsibility, transparency, and consistency in our work, striving to build partnerships based on mutual trust. Bakery production requires attention to every detail, and it is this comprehensive approach that enables us to create products that meet modern quality standards.</p><p> By choosing  Biteitorray , you gain a partner who focuses on every stage of the production process—from raw material preparation to finished product release. Our goal is consistent quality, a wide range of products, and continuous technological improvements to ensure that every batch of baked goods meets high production standards.</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container pad-2">
+                    <div class="row">
+                        <div class="wow bounceInUp animated" data-wow-duration="2.5s" data-wow-delay="20ms">
+                            <div class="slide-partners">
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q900.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q901.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q902.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q903.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q904.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q905.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q906.png" alt=""></div>
+                                </div>
+                                <div class="slide-partners--item">
+                                    <div class="slide-partners__box"><img src="assets/images/partners-q907.png" alt=""></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="main--block middlePadding product__elementld"  id="worker">
+                <div class="container">
+                    <div class="row">
+                        <h3 class="title-section wow slideInDown" data-wow-duration="2s">Our People</h3>
+                        <div class="col wow bounceInUp animated" data-wow-duration="2.5s" data-wow-delay="20ms">
+                            <div class="ourPersonnel">
+    <div class="ourPersonnel--item__profileog--details">
+        <div class="ourPersonnel--item_image">
+            <img src="assets/images/avatar-zL-0.jpg" alt="">
+        </div>
+        <div class="ourPersonnel--item_content">
+            <h3>Kiki Nieves</h3>
+            <h5>Baker</h5>
+        </div>
+    </div>
+    <div class="ourPersonnel--item__profileog--details">
+        <div class="ourPersonnel--item_image">
+            <img src="assets/images/male-Ny99g-0.jpg" alt="">
+        </div>
+        <div class="ourPersonnel--item_content">
+            <h3>Virgil Sweeney</h3>
+            <h5>Pastry Chef</h5>
+        </div>
+    </div>
+    <div class="ourPersonnel--item__profileog--details">
+        <div class="ourPersonnel--item_image">
+            <img src="assets/images/avatar-zL-1.jpg" alt="">
+        </div>
+        <div class="ourPersonnel--item_content">
+            <h3>Maci Hopper</h3>
+            <h5>Quality Control Specialist</h5>
+        </div>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            
+            <div class="middlePadding com-pad" id="rev">
+                <div class="container">
+                    <div class="row">
+                        <div class="wow slideInDown" data-wow-duration="2s">
+                            <div class="comments-block">
+    <div class="comments-block__item product__elementld">
+        <div><i class="bi bi-chat-square-quote-fill"></i></div>
+        <div class="comment fst-normal">I love starting my day with Biteitorray's pastries. They are delicious and perfect for a quick breakfast.</div>
+        <div class="fw-normal">Kiki Nieves - <span>Baker</span></div>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+
+            <div class="statformblock middlePadding" >
+                <div class="container">
+                    <div class="row">
+                        
+                        <div class="col main--block__content wow slideInRight" data-wow-duration="1.5s">
+                            <div class="statistisc-wrap">
+    <div class="statistisc-wrap--item product__elementld">
+        <p>Successfully completed projects</p>
+        <span>5530</span>
+    </div>
+    <div class="statistisc-wrap--item product__elementld">
+        <p>Requests executed</p>
+        <span>53513</span>
+    </div>
+    <div class="statistisc-wrap--item product__elementld">
+        <p>Customer problems solved</p>
+        <span>2684</span>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           
+            
+
+            <div class="middlePadding cont-div profileog--details" id="contact">
+                <div class="container">
+                    <div class="row flex-column maincont">
+                        <div class="col contbl wow slideInLeft" data-wow-duration="1.5s">
+                            
+                            <div class="contbl--item">
+                                <div class="contbl--item_icon"><i class="bi bi-info"></i></div>
+                                <div class="contbl--item_text politblock">
+                                    <a href="privacy.html" target="_blank">Privacy policy</a>
+                                    <a href="terms-of-service.html" target="_blank">Terms & Conditions</a>
+                                    <a href="legal-disclaimer.html" target="_blank">Disclaimer</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+
+
+
+            <script type="text/javascript" src="files-src/javascript/wow.min.js"></script>
+            <script type="text/javascript" src="files-src/javascript/fancybox.js"></script>
+            <script type="text/javascript" src="files-src/javascript/jquery.fancybox.js"></script>
+            <script type="text/javascript" src="files-src/javascript/slick.js"></script>
+        
+
+
+        <script>
+            let count = 5;
+            if(count != 4){
+                new WOW().init();
+            }
+
+            $('.slide-partners').slick({
+                dots: true,
+                infinite: true,
+                speed: 300,
+                slidesToShow: count,
+                arrows: false,
+                autoplay: true,
+                autoplaySpeed: 2000,
+                responsive: [
+                    {
+                    breakpoint: 1024,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 1,
+                        infinite: true,
+                        dots: true
+                    }
+                    },
+                    {
+                    breakpoint: 600,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 2
+                    }
+                    },
+                    {
+                    breakpoint: 480,
+                    settings: {
+                        slidesToShow: 1,
+                        slidesToScroll: 2
+                    }
+                    }
+                ]
+                });
+        </script>
+
+        
+
+        
+        
+    </body>
+    
+</html>
+
